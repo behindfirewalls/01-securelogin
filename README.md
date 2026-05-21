@@ -1,4 +1,4 @@
-# 01 — SecureLogin
+# 01  SecureLogin
 
 A deliberately vulnerable authentication system built for learning web application security.
 
